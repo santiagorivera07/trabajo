@@ -1,0 +1,145 @@
+#cabecera {
+  background-color: #3498db;
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+.tarjeta {
+  background-color: #ecf0f1;
+  border: 2px solid #bdc3c7;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 8px;
+}
+#titulo-principal {
+  background-color: green;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.contenido {
+  background-color: #add8e6; /* azul claro */
+  padding: 15px;
+  margin: 10px;
+}
+
+#pie-pagina {
+  background-color: gray;
+  color: white;
+  text-align: center;
+  font-size: 12px;
+  padding: 10px;
+}
+#experimental {
+  background: linear-gradient(45deg, #ff6f61, #f1c40f);
+  font-size: 24px;
+  width: 300px;
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+#mi-div { color: red; background-color: blue;  padding: 20px;
+}
+
+.clase-ejemplo {
+font-size: 18px;
+text-align: center;
+}
+
+.miprimediv {
+    background-color: lightblue;
+    padding: 20px;
+    font-size: 18px;
+    color: darkblue;
+    border: 2px solid blue;
+    text-align: center;
+ }
+.padre {
+    background-color: #f2f2f2;
+    padding: 20px;
+    border: 2px solid gray;
+}
+
+.hijo {
+    background-color: #d9edf7;
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #31708f;
+  }
+   .contenedor {
+    border: 2px solid #333;
+    background-color: #f9f9f9;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    width: 300px;
+  }
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f7f7f7;
+  padding: 20px;
+}
+
+.casa {
+  border: 3px solid brown;
+  padding: 15px;
+  background-color: #fff0e0;
+  max-width: 400px;
+  margin: auto;
+}
+
+.planta-alta, .planta-baja {
+  border: 2px dashed #a0522d;
+  margin: 10px 0;
+  padding: 10px;
+  background-color: #fff8dc;
+}
+
+.dormitorio, .baño, .sala, .cocina {
+  background-color: #f0f0f0;
+  padding: 8px;
+  margin: 5px 0;
+  border: 1px solid #ccc;
+}
+.contenedor {
+    border: 2px solid #333;
+    background-color: #f9f9f9;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    width: 300px;
+  }
+
+  .contenedor h1 {
+    color: #2c3e50;
+  }
+.producto {
+margin: 10px;
+padding: 20px;
+color: white;
+font-family: Arial, sans-serif;
+text-align: center;
+font-weight: bold;
+border-radius: 4px;
+}
+
+.producto{
+background-color: #077fcf; 
+}
+.producto {
+background-color: #e74c3c; 
+}
+.producto4{
+background: linear-gradient(to right, #241e1f, #ffb347);
+color: white;
+border-radius: 10px;
+}
+.micaja { background-color: #f1c40f;
+padding: 20px;
+width: 250px;
+border: 3px;}
+.caja-content-box { width: 200px; height: 100px; padding: 25px; border: 5px solid #e74c3c; background: #ffebee; box-sizing: content-box; /* Por defecto */ text-align: center; margin: 10px; } .caja-border-box { width: 200px; height: 100px; padding: 25px; border: 5px solid #27ae60; background: #e8f5e8; box-sizing: border-box; text-align: center; margin: 10px; }
+#caja-espaciado { /* Padding específico */ padding-top: 30px; padding-left: 20px; padding-right: 20px; padding-bottom: 10px; /* Margin específico */ margin-top: 40px; margin-left: auto; margin-right: auto; margin-bottom: 20px; /* Apariencia */ background: linear-gradient(135deg, #667eea, #764ba2); color: white; width: 300px; text-align: center; border-radius: 8px; }
+#caja-espaciado { /* Padding: arriba | lateral | abajo */ padding: 30px 20px 10px; /* Margin: arriba | auto (horizontal) | abajo */ margin: 40px auto 20px; /* Resto igual... */ }
